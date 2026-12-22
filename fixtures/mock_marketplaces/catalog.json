@@ -1,0 +1,198 @@
+{
+  "organization": {
+    "name": "EXPIM Демо"
+  },
+  "accounts": [
+    {
+      "marketplace": "ozon",
+      "name": "Ozon Demo",
+      "external_account_id": "ozon-demo",
+      "currency": "RUB",
+      "timezone": "Europe/Moscow"
+    },
+    {
+      "marketplace": "wb",
+      "name": "Wildberries Demo",
+      "external_account_id": "wb-demo",
+      "currency": "RUB",
+      "timezone": "Europe/Moscow"
+    }
+  ],
+  "warehouses": [
+    {
+      "key": "ozon_fbo",
+      "name": "Склад FBO Ozon",
+      "type": "fbo",
+      "marketplace": "ozon"
+    },
+    {
+      "key": "wb_fbo",
+      "name": "Склад FBO WB",
+      "type": "fbo",
+      "marketplace": "wb"
+    }
+  ],
+  "suppliers": [
+    "ООО «Северный импорт»",
+    "АО «Восток Трейд»",
+    "ИП Смирнова Е. В."
+  ],
+  "products": [
+    {
+      "internal_sku": "SKU-001",
+      "name": "Термокружка 500 мл",
+      "brand": "EXPIM Home",
+      "category": "Посуда",
+      "status": "active",
+      "base_price_minor": 149000,
+      "cost_minor": 62000,
+      "commission_rate": 0.15,
+      "logistics_minor": 6900,
+      "return_rate": 0.06,
+      "marketplaces": ["ozon", "wb"]
+    },
+    {
+      "internal_sku": "SKU-002",
+      "name": "Набор кухонных полотенец (3 шт.)",
+      "brand": "EXPIM Home",
+      "category": "Текстиль",
+      "status": "active",
+      "base_price_minor": 89900,
+      "cost_minor": 31000,
+      "commission_rate": 0.14,
+      "logistics_minor": 5900,
+      "return_rate": 0.05,
+      "marketplaces": ["ozon", "wb"]
+    },
+    {
+      "internal_sku": "SKU-003",
+      "name": "Кроссовки лёгкие Urban",
+      "brand": "StepUp",
+      "category": "Обувь",
+      "status": "active",
+      "base_price_minor": 459000,
+      "cost_minor": 210000,
+      "commission_rate": 0.16,
+      "logistics_minor": 9900,
+      "return_rate": 0.48,
+      "marketplaces": ["ozon", "wb"]
+    },
+    {
+      "internal_sku": "SKU-004",
+      "name": "Рюкзак городской 20 л",
+      "brand": "StepUp",
+      "category": "Аксессуары",
+      "status": "active",
+      "base_price_minor": 329000,
+      "cost_minor": 145000,
+      "commission_rate": 0.15,
+      "logistics_minor": 8900,
+      "return_rate": 0.08,
+      "marketplaces": ["ozon", "wb"]
+    },
+    {
+      "internal_sku": "SKU-005",
+      "name": "Лампа настольная LED",
+      "brand": "Lumio",
+      "category": "Освещение",
+      "status": "active",
+      "base_price_minor": 189000,
+      "cost_minor": 74000,
+      "commission_rate": 0.12,
+      "logistics_minor": 7900,
+      "return_rate": 0.05,
+      "marketplaces": ["ozon"]
+    },
+    {
+      "internal_sku": "SKU-006",
+      "name": "Органайзер для ящика",
+      "brand": "EXPIM Home",
+      "category": "Хранение",
+      "status": "active",
+      "base_price_minor": 59000,
+      "cost_minor": 19000,
+      "commission_rate": 0.15,
+      "logistics_minor": 4900,
+      "return_rate": 0.04,
+      "marketplaces": ["ozon"]
+    },
+    {
+      "internal_sku": "SKU-007",
+      "name": "Чайник заварочный стеклянный",
+      "brand": "TeaCraft",
+      "category": "Посуда",
+      "status": "active",
+      "base_price_minor": 119000,
+      "cost_minor": 52000,
+      "commission_rate": 0.15,
+      "logistics_minor": 6900,
+      "return_rate": 0.07,
+      "marketplaces": ["ozon"]
+    },
+    {
+      "internal_sku": "SKU-008",
+      "name": "Плед флисовый 150×200",
+      "brand": "SoftLine",
+      "category": "Текстиль",
+      "status": "active",
+      "base_price_minor": 219000,
+      "cost_minor": 98000,
+      "commission_rate": 0.14,
+      "logistics_minor": 8900,
+      "return_rate": 0.05,
+      "marketplaces": ["ozon"]
+    },
+    {
+      "internal_sku": "SKU-009",
+      "name": "Термос спортивный 750 мл",
+      "brand": "EXPIM Home",
+      "category": "Посуда",
+      "status": "active",
+      "base_price_minor": 179000,
+      "cost_minor": 76000,
+      "commission_rate": 0.15,
+      "logistics_minor": 7900,
+      "return_rate": 0.06,
+      "marketplaces": ["wb"]
+    },
+    {
+      "internal_sku": "SKU-010",
+      "name": "Наушники беспроводные Bass",
+      "brand": "SoundGo",
+      "category": "Электроника",
+      "status": "active",
+      "base_price_minor": 249000,
+      "cost_minor": 110000,
+      "commission_rate": 0.14,
+      "logistics_minor": 8900,
+      "return_rate": 0.50,
+      "marketplaces": ["wb"]
+    },
+    {
+      "internal_sku": "SKU-011",
+      "name": "Массажёр ручной",
+      "brand": "RelaxPro",
+      "category": "Красота и здоровье",
+      "status": "active",
+      "base_price_minor": 139000,
+      "cost_minor": 48000,
+      "commission_rate": 0.15,
+      "logistics_minor": 6900,
+      "return_rate": 0.09,
+      "marketplaces": ["wb"]
+    },
+    {
+      "internal_sku": "SKU-012",
+      "name": "Кабель USB-C 2 м",
+      "brand": "SoundGo",
+      "category": "Электроника",
+      "status": "active",
+      "base_price_minor": 19900,
+      "cost_minor": 12500,
+      "commission_rate": 0.17,
+      "logistics_minor": 9900,
+      "return_rate": 0.10,
+      "marketplaces": ["wb"]
+    }
+  ]
+}
