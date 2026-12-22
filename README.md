@@ -23,7 +23,7 @@
 ### 1. Перейти в каталог проекта
 
 ```powershell
-cd D:\Work\expim_qualify
+cd <project_path>
 ```
 
 ### 2. Проверить, что Docker Desktop запущен
